@@ -1,0 +1,29 @@
+2026-05-15 20:18:17.207957 - Cliente registrado correctamente
+Cliente registrado correctamente
+Servicio de sala creado correctamente
+Cliente registrado correctamente
+Servicio de sala creado correctamente
+Cliente registrado correctamente
+Servicio de sala creado correctamente
+Equipo alquilado correctamente
+Cliente registrado correctamente
+Servicio de sala creado correctamente
+Equipo alquilado correctamente
+2026-05-17 13:03:40.423884 - Cliente registrado correctamente
+2026-05-17 13:03:40.425005 - Servicio de sala creado correctamente
+2026-05-17 13:03:40.426536 - Equipo alquilado correctamente
+2026-05-17 13:03:40.428302 - Asesoría creada correctamente
+2026-05-17 13:03:40.429556 - Reserva confirmada
+2026-05-17 13:03:40.430612 - Cliente inválido: Nombre vacío
+2026-05-17 13:03:40.431803 - Error en sala: Las horas deben ser mayores a 0
+2026-05-17 13:03:40.433426 - Error en equipo: Los días deben ser mayores a 0
+2026-05-17 13:03:40.435324 - Error en asesoría: Las horas deben ser mayores a 0
+2026-05-17 13:23:43.709174 - Cliente registrado correctamente
+2026-05-17 13:23:43.710231 - Servicio de sala creado correctamente
+2026-05-17 13:23:43.711765 - Equipo alquilado correctamente
+2026-05-17 13:23:43.712990 - Asesoría creada correctamente
+2026-05-17 13:23:43.714656 - Reserva confirmada
+2026-05-17 13:23:43.716222 - Cliente inválido: Nombre vacío
+2026-05-17 13:23:43.718084 - Error en sala: Las horas deben ser mayores a 0
+2026-05-17 13:23:43.720151 - Error en equipo: Los días deben ser mayores a 0
+2026-05-17 13:23:43.721479 - Error en asesoría: Las horas deben ser mayores a 0
